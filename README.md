@@ -1,5 +1,5 @@
 # try_to_impl_pid
-# 这是一个尝试实现 PID 控制器的项目，你只需要实现 update 函数即可。
+# 这是一个尝试实现 PID 控制器的项目，你只需要实现 src/pid.cpp 中的 update 函数,进行简单的参数调节即可。
 # 项目结构
 - pid.hpp: PID 控制器的头文件
 - pid.cpp: PID 控制器的实现文件
