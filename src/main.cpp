@@ -2,7 +2,7 @@
 #include "../pid_testing_and_visualization/pid_test_utils.hpp"
 #include <cmath>
 
-inline void testPID() {
+void testPID() {
     pid_config cfg;
     cfg.Kp = 1.0f;
     cfg.Ki = 0.1f;
