@@ -1,5 +1,6 @@
 #include "pid.hpp"
 #include "../pid_testing_and_visualization/pid_test_utils.hpp"
+#include "pid.cpp"
 #include <cmath>
 
 void testPID() {

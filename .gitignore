@@ -1,4 +1,5 @@
 /build/
 /.vscode/
 /pid.exe
-/pid_chart.html
+/src/pid_chart.html
+/main.exe
