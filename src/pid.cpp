@@ -8,7 +8,6 @@ float PID::update(float setpoint, float measurement, float dt) {
 
     // 积分项（含限幅）
     integral_ += error * dt;
-    integral_ = std::clamp(integral_, -config_.IntegralLimit, config_.IntegralLimit);
     float i_out = config_.Ki * integral_;
 
     // 微分项
@@ -19,7 +18,6 @@ float PID::update(float setpoint, float measurement, float dt) {
 
     // 输出限幅
     float output = p_out + i_out + d_out;
-    output = std::clamp(output, -config_.OutputLimit, config_.OutputLimit);
 
     return output;
 }

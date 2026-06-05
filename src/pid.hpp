@@ -7,8 +7,6 @@ struct pid_config {
     float Kp;            // 比例系数
     float Ki;            // 积分系数
     float Kd;            // 微分系数
-    float IntegralLimit; // 积分限幅
-    float OutputLimit;   // 输出限幅
 };
 
 class PID {
