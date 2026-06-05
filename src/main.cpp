@@ -18,17 +18,22 @@ void testPID() {
     float dt = 0.1f;
     int steps = 100;
 
-    // 收集仿真数据
+    // 收集仿真数据（从初始值开始）
     std::vector<float> step_vec;
     std::vector<float> setpoint_vec;
     std::vector<float> measurement_vec;
     std::vector<float> output_vec;
 
+    step_vec.push_back(0.0f);
+    setpoint_vec.push_back(setpoint);
+    measurement_vec.push_back(measurement);
+    output_vec.push_back(0.0f);
+
     for (int i = 0; i < steps; ++i) {
         float output = pid.update(setpoint, measurement, dt);
         measurement += output * dt;
 
-        step_vec.push_back(static_cast<float>(i));
+        step_vec.push_back(static_cast<float>(i + 1));
         setpoint_vec.push_back(setpoint);
         measurement_vec.push_back(measurement);
         output_vec.push_back(output);
