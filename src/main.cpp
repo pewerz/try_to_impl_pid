@@ -32,7 +32,7 @@ void testPID() {
 
     for (int i = 0; i < steps; ++i) {
         float output = pid.update(setpoint, measurement, dt);
-        measurement = output;
+        measurement += output;
 
         step_vec.push_back(static_cast<float>(i + 1));
         setpoint_vec.push_back(setpoint);
