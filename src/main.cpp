@@ -5,7 +5,7 @@
 
 void testPID() {
     pid_config cfg;
-    cfg.Kp = 1.0f;
+    cfg.Kp = 10.0f;
     cfg.Ki = 0.1f;
     cfg.Kd = 0.05f;
     cfg.IntegralLimit = 5.0f;
