@@ -1,23 +1,7 @@
 #include "pid.hpp"
 
 float PID::update(float setpoint, float measurement, float dt) {
-    float error = setpoint - measurement;
-
-    // 比例项
-    float p_out = config_.Kp * error;
-
-    // 积分项（含限幅）
-    integral_ += error * dt;
-    float i_out = config_.Ki * integral_;
-
-    // 微分项
-    float derivative = (error - prev_error_) / dt;
-    float d_out = config_.Kd * derivative;
-
-    prev_error_ = error;
-
-    // 输出限幅
-    float output = p_out + i_out + d_out;
-
-    return output;
+    return ;
 }
+
+
